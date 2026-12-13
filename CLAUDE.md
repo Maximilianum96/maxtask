@@ -19,5 +19,5 @@ chat and continues from the summary). The owner wants this to happen early, at a
 Keep this short and up to date. Update it when a task finishes or a decision is made, so the
 next chat (or a chat after compaction) can pick up without the old conversation.
 
-- Decisions: _none recorded yet_
+- Decisions: removed the unconfigured Azure deploy workflow (2026-12-13); add a new one once there is an app to deploy.
 - Open to-dos: _none recorded yet_
